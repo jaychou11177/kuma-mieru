@@ -14,17 +14,13 @@
     "dev": "bun run generate && bun run lint:fix && next dev --turbopack --port 3881",
     "start": "bun run generate && bun .next/standalone/server.js",
     "start:docker": "bun run generate && bun run scripts/docker-init.ts && bun ./server.js",
-
     "build": "bun run generate && next build",
     "build:analyze": "bun run generate && ANALYZE=true next build",
     "build:cloudflare": "CF_DEPLOYMENT=true bun run generate && opennextjs-cloudflare build",
-
     "deploy:cloudflare": "CF_DEPLOYMENT=true opennextjs-cloudflare deploy",
-
     "lint": "biome check .",
     "lint:fix": "biome check --write . && biome format --write .",
     "format": "biome format .",
-
     "generate": "bun scripts/generate-config.ts && bun scripts/generate-image-domains.ts && bun scripts/banner.ts",
     "generate:config": "bun scripts/generate-config.ts",
     "generate:domains": "bun scripts/generate-image-domains.ts",
@@ -51,7 +47,7 @@
     "json5": "^2.2.3",
     "lucide-react": "^0.483.0",
     "markdown-it": "^14.1.0",
-    "next": "^15.3.3",
+    "next": "15.3.8",
     "next-intl": "^4.1.0",
     "next-themes": "^0.4.6",
     "react": "^19.1.0",
@@ -85,5 +81,11 @@
     "typescript": "^5.8.3",
     "wrangler": "^4.19.2"
   },
-  "trustedDependencies": ["@biomejs/biome", "@heroui/shared-utils", "esbuild", "sharp", "workerd"]
+  "trustedDependencies": [
+    "@biomejs/biome",
+    "@heroui/shared-utils",
+    "esbuild",
+    "sharp",
+    "workerd"
+  ]
 }
